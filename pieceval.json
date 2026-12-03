@@ -1,0 +1,8 @@
+{
+  "Pawn": "100 score",
+  "Knight": "300 score",
+  "Bishop": "300 score",
+  "Rook": "500 score",
+  "Queen": "900 score",
+  "King": "Undefined (No score), [0]"
+}
